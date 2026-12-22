@@ -7,12 +7,16 @@ Browse them with previews and how-to guides at **[aiagencymalaysia.my/resources]
 
 ## Skills
 
-_Coming soon._
+| Skill | What it does | Page |
+|---|---|---|
+| [google-ads-waste-check](google-ads-waste-check/) | Finds Google Ads searches that spend money with no leads and suggests safe negative keywords (EN/BM/中文). Read-only. | [aiagencymalaysia.my](https://aiagencymalaysia.my/resources/skills/google-ads-waste-check/) |
 
 ## Using a skill
 
 Each skill lives in its own folder with a `SKILL.md` file and a short how-to.
-Download the folder and add it to your AI tool (for example Claude) as a skill.
+Download the folder and add it to your AI tool (for example Claude) as a skill. Each folder also has a ChatGPT version (`CHATGPT-PROMPT.md`).
+
+Licence: [MIT](LICENSE).
 
 ## Safety
 
