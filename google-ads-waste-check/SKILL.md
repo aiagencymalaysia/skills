@@ -24,7 +24,7 @@ If you can run code, run the script with the files they gave you:
 python3 scripts/waste_check.py --terms <search_terms.csv> --keywords <keywords.csv> --out report.md
 ```
 
-Add `--currency S$` (or another label) if the account is not in ringgit. The script reads the files only. It needs no internet and no login.
+Add `--currency USD` (or another label) if the account is not in ringgit. The script reads the files only. It needs no internet and no login.
 
 If you cannot run code, do the same steps by hand in this order:
 1. Add up clicks, cost and conversions per search term. Work out the cost per lead (total cost ÷ total conversions).
@@ -38,7 +38,7 @@ If you cannot run code, do the same steps by hand in this order:
 
 The script cannot know what the business sells. Before you suggest anything, read the **example searches** next to every flagged word and ask: "Could this person buy from this business?"
 
-- If yes, it is their product: **never** suggest blocking it, even with 0 leads. Example: a tablet rental shop sees "mini" with 0 leads, but the searches are "ipad mini rental". Those are buyers. The fix is the page or the bid, not a negative.
+- If yes, it is their product: **never** suggest blocking it, even with 0 leads. Example: an aircond service business sees "chemical" with 0 leads, but the searches are "aircond chemical wash". Those are buyers. The fix is the page or the bid, not a negative.
 - If the searcher clearly wants something else (a job, a free download, a different product, a homework answer), it is waste.
 - If unsure, say so and ask the user. Do not guess.
 
