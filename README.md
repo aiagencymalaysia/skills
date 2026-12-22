@@ -10,6 +10,7 @@ Browse them with previews and how-to guides at **[aiagencymalaysia.my/resources]
 | Skill | What it does | Page |
 |---|---|---|
 | [google-ads-waste-check](google-ads-waste-check/) | Finds Google Ads searches that spend money with no leads and suggests safe negative keywords (EN/BM/中文). Read-only. | [aiagencymalaysia.my](https://aiagencymalaysia.my/resources/skills/google-ads-waste-check/) |
+| [ai-recommendation-check](ai-recommendation-check/) | Writes 20 buyer questions in EN/BM/中文 and scores how often ChatGPT and Gemini name your business, who they name instead and which sites they cite. | [aiagencymalaysia.my](https://aiagencymalaysia.my/resources/skills/ai-recommendation-check/) |
 
 ## Using a skill
 
