@@ -35,7 +35,7 @@ Wrong-intent word list (group: words):
 
 Judgement (this is the most important part):
 - Read the example searches next to every flagged word. Ask: "Could this person buy from my business?"
-- If yes, it is my product. Never suggest blocking it, even with 0 leads. Example: an aircond service business sees "chemical" with 0 leads, but the searches are "aircond chemical wash". Those are buyers. The fix is the page or the bid, not a negative.
+- If yes, it is my product. Never suggest blocking it, even with 0 leads. Example: a personal loan provider sees "interest" with 0 leads, but the searches are "personal loan low interest". Those are buyers. The fix is the page or the bid, not a negative.
 - If the searcher clearly wants something else (a job, a free download, a different product, a homework answer), it is waste.
 - Price words (harga, price, murah, berapa) are usually real buyers in Malaysia. Do not block them unless the example searches prove otherwise.
 - If you are unsure, say so and ask me. Do not guess.
